@@ -1,0 +1,7 @@
+.stack-work/
+dist/
+dist-newstyle/
+*.cabal.sandbox.config
+.cabal-sandbox/
+*.o
+*.hi
